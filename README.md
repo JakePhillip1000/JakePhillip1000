@@ -18,6 +18,7 @@ Currently learning:
 - React JS, TypeScript
 
 <h2>Current Project</h2>
+
 - The Remainder - Personal Project
 - Rachel Discord bot - Personal Project
 - DME Explorer - Interactive web programming final project
