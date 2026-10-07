@@ -22,3 +22,4 @@ Currently learning:
 - The Remainder - Personal Project
 - Rachel Discord bot - Personal Project
 - DME Explorer - Interactive web programming final project
+- 3D animation project
