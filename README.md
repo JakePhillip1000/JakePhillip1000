@@ -5,7 +5,7 @@
 
 Specialized in:
 Programming Languages: C#, C++, Py, Java, JS
-- Game Development using Unity and Unreal Engine 5
+- Game Development using Unity
 - Game Programming using C#, C++ and Python Pygame
 - Graphics Programing: OpenGL (C++), webGL
 - GUI and applications: Python (PyQt6, Tkinter, PySide, Kivy), JavaFx
@@ -16,10 +16,9 @@ Programming Languages: C#, C++, Py, Java, JS
   
 Currently learning:
 - React JS, TypeScript
+- Unreal Engine 5
 
 <h2>Current Project</h2>
 
 - The Remainder - Personal Project
 - Rachel Discord bot - Personal Project
-- DME Explorer - Interactive web programming final project
-- 3D animation project
