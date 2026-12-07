@@ -12,7 +12,7 @@ Programming Languages: C#, C++, Py, Java, JS
 - Web design and full-stack development: JS, HTML, CSS, Python Django, Node JS, PostgreSQL
 - Machine Learning, Deep Learning: Python Numpy, Pandas, Matplotlib, Scikit-learn, Pytorch, Tensorflow, OpenCV
 - 3D modeling, animations, sculpting: Blender, Autodesk Maya
-- Blender Geometry nodes specialist ""
+- Blender Geometry nodes & scripting specialist
   
 Currently learning:
 - React JS, TypeScript
